@@ -56,34 +56,34 @@ type Raw = [string, string, Sector, string, number, number, number, number?]
 const RAW: Raw[] = [
 
   // Banking & Finance
-  ['HDFCBANK', 'HDFC Bank Ltd', 'Bank', 'Banking & Finance', nan, nan, 0.198, 0.0042],
-  ['ICICIBANK', 'ICICI Bank Ltd', 'Bank', 'Banking & Finance', nan, nan, 0.214, 0.0061],
-  ['SBIN', 'State Bank of India', 'Bank', 'Banking & Finance', nan, nan, 0.238, 0.0034],
+  ['HDFCBANK', 'HDFC Bank Ltd', 'Bank', 'Banking & Finance', 858.15, -1.14, 0.198, 0.0042],
+  ['ICICIBANK', 'ICICI Bank Ltd', 'Bank', 'Banking & Finance', 1650.00, 0.24, 0.214, 0.0061],
+  ['SBIN', 'State Bank of India', 'Bank', 'Banking & Finance', 1133.50, -0.19, 0.238, 0.0034],
   ['KOTAKBANK', 'Kotak Mahindra Bank Ltd', 'Bank', 'Banking & Finance', nan, nan, 0.221, 0.0014],
-  ['AXISBANK', 'Axis Bank Ltd', 'Bank', 'Banking & Finance', nan, nan, 0.241, 0.0033],
-  ['BAJFINANCE', 'Bajaj Finance Ltd', 'Bank', 'Banking & Finance', nan, nan, 0.285, 0.0068],
-  ['BAJAJFINSV', 'Bajaj Finserv Ltd', 'Bank', 'Banking & Finance', nan, nan, 0.272, 0.0042],
+  ['AXISBANK', 'Axis Bank Ltd', 'Bank', 'Banking & Finance', 1408.80, -0.11, 0.241, 0.0033],
+  ['BAJFINANCE', 'Bajaj Finance Ltd', 'Bank', 'Banking & Finance', 1084.80, -0.11, 0.285, 0.0068],
+  ['BAJAJFINSV', 'Bajaj Finserv Ltd', 'Bank', 'Banking & Finance', 1813.00, -1.42, 0.272, 0.0042],
   ['INDUSINDBK', 'IndusInd Bank Ltd', 'Bank', 'Banking & Finance', nan, nan, 0.334, -0.0015],
 
   // IT & Technology
-  ['TCS', 'Tata Consultancy Services Ltd', 'IT', 'IT & Technology', nan, nan, 0.186, 0.0044],
-  ['INFY', 'Infosys Ltd', 'IT', 'IT & Technology', nan, nan, 0.214, 0.0039],
-  ['HCLTECH', 'HCL Technologies Ltd', 'IT', 'IT & Technology', nan, nan, 0.204, 0.0043],
-  ['WIPRO', 'Wipro Ltd', 'IT', 'IT & Technology', nan, nan, 0.236, 0.0016],
-  ['TECHM', 'Tech Mahindra Ltd', 'IT', 'IT & Technology', nan, nan, 0.262, -0.0008],
+  ['TCS', 'Tata Consultancy Services Ltd', 'IT', 'IT & Technology', 2522.30, -3.92, 0.186, 0.0044],
+  ['INFY', 'Infosys Ltd', 'IT', 'IT & Technology', 1156.00, -1.76, 0.214, 0.0039],
+  ['HCLTECH', 'HCL Technologies Ltd', 'IT', 'IT & Technology', 1395.00, -2.69, 0.204, 0.0043],
+  ['WIPRO', 'Wipro Ltd', 'IT', 'IT & Technology', 193.02, -1.36, 0.236, 0.0016],
+  ['TECHM', 'Tech Mahindra Ltd', 'IT', 'IT & Technology', 906.50, -1.94, 0.262, -0.0008],
   ['PERSISTENT', 'Persistent Systems Ltd', 'IT', 'IT & Technology', nan, nan, 0.258, 0.0037],
 
   // Energy, Oil & Power
-  ['RELIANCE', 'Reliance Industries Ltd', 'Energy', 'Energy, Oil & Power', nan, nan, 0.242, 0.0057],
-  ['ONGC', 'Oil & Natural Gas Corporation Ltd', 'Energy', 'Energy, Oil & Power', nan, nan, 0.284, 0.0009],
-  ['NTPC', 'NTPC Ltd', 'Energy', 'Energy, Oil & Power', nan, nan, 0.226, 0.0031],
-  ['POWERGRID', 'Power Grid Corporation of India', 'Energy', 'Energy, Oil & Power', nan, nan, 0.198, 0.0026],
-  ['COALINDIA', 'Coal India Ltd', 'Energy', 'Energy, Oil & Power', nan, nan, 0.254, 0.0011],
-  ['TATAPOWER', 'Tata Power Company Ltd', 'Energy', 'Energy, Oil & Power', nan, nan, 0.318, 0.0028],
+  ['RELIANCE', 'Reliance Industries Ltd', 'Energy', 'Energy, Oil & Power', 1349.10, -1.46, 0.242, 0.0057],
+  ['ONGC', 'Oil & Natural Gas Corporation Ltd', 'Energy', 'Energy, Oil & Power', 221.00, -0.98, 0.284, 0.0009],
+  ['NTPC', 'NTPC Ltd', 'Energy', 'Energy, Oil & Power', 325.00, -0.72, 0.226, 0.0031],
+  ['POWERGRID', 'Power Grid Corporation of India', 'Energy', 'Energy, Oil & Power', 266.00, -2.04, 0.198, 0.0026],
+  ['COALINDIA', 'Coal India Ltd', 'Energy', 'Energy, Oil & Power', 392.10, -0.43, 0.254, 0.0011],
+  ['TATAPOWER', 'Tata Power Company Ltd', 'Energy', 'Energy, Oil & Power', 326.60, -1.06, 0.318, 0.0028],
 
   // Auto & EV
-  ['HEROMOTOCO', 'Hero MotoCorp Ltd', 'Auto', 'Auto & EV', nan, nan, 0.232, 0.0032],
-  ['M&M', 'Mahindra & Mahindra Ltd', 'Auto', 'Auto & EV', nan, nan, 0.256, 0.0048],
+  ['HEROMOTOCO', 'Hero MotoCorp Ltd', 'Auto', 'Auto & EV', 5352.00, -1.80, 0.232, 0.0032],
+  ['M&M', 'Mahindra & Mahindra Ltd', 'Auto', 'Auto & EV', 3428.20, 0.18, 0.256, 0.0048],
   ['MARUTI', 'Maruti Suzuki India Ltd', 'Auto', 'Auto & EV', nan, nan, 0.218, 0.0046],
   ['BAJAJ-AUTO', 'Bajaj Auto Ltd', 'Auto', 'Auto & EV', nan, nan, 0.232, 0.0031],
   ['EICHERMOT', 'Eicher Motors Ltd', 'Auto', 'Auto & EV', nan, nan, 0.244, 0.0038],
@@ -91,22 +91,22 @@ const RAW: Raw[] = [
   // Pharma & Healthcare
   ['SUNPHARMA', 'Sun Pharmaceutical Industries Ltd', 'Pharma', 'Pharma & Healthcare', nan, nan, 0.192, 0.0044],
   ['DRREDDY', 'Dr. Reddy\'s Laboratories Ltd', 'Pharma', 'Pharma & Healthcare', nan, nan, 0.206, 0.0013],
-  ['CIPLA', 'Cipla Ltd', 'Pharma', 'Pharma & Healthcare', nan, nan, 0.198, 0.0034],
-  ['APOLLOHOSP', 'Apollo Hospitals Enterprise Ltd', 'Pharma', 'Pharma & Healthcare', nan, nan, 0.228, 0.0029],
+  ['CIPLA', 'Cipla Ltd', 'Pharma', 'Pharma & Healthcare', 1433.20, -1.54, 0.198, 0.0034],
+  ['APOLLOHOSP', 'Apollo Hospitals Enterprise Ltd', 'Pharma', 'Pharma & Healthcare', 9108.00, -0.02, 0.228, 0.0029],
 
   // FMCG & Consumer
-  ['ITC', 'ITC Ltd', 'FMCG', 'FMCG & Consumer', nan, nan, 0.176, 0.0022],
-  ['HINDUNILVR', 'Hindustan Unilever Ltd', 'FMCG', 'FMCG & Consumer', nan, nan, 0.168, 0.0008],
-  ['TITAN', 'Titan Company Ltd', 'FMCG', 'FMCG & Consumer', nan, nan, 0.235, 0.0045],
-  ['NESTLEIND', 'Nestle India Ltd', 'FMCG', 'FMCG & Consumer', nan, nan, 0.172, -0.0006],
-  ['ASIANPAINT', 'Asian Paints Ltd', 'FMCG', 'FMCG & Consumer', nan, nan, 0.224, 0.0012],
+  ['ITC', 'ITC Ltd', 'FMCG', 'FMCG & Consumer', 303.50, -1.54, 0.176, 0.0022],
+  ['HINDUNILVR', 'Hindustan Unilever Ltd', 'FMCG', 'FMCG & Consumer', 2150.30, -1.18, 0.168, 0.0008],
+  ['TITAN', 'Titan Company Ltd', 'FMCG', 'FMCG & Consumer', 4600.70, -2.32, 0.235, 0.0045],
+  ['NESTLEIND', 'Nestle India Ltd', 'FMCG', 'FMCG & Consumer', 1286.60, -1.23, 0.172, -0.0006],
+  ['ASIANPAINT', 'Asian Paints Ltd', 'FMCG', 'FMCG & Consumer', 2573.80, -0.49, 0.224, 0.0012],
 
   // Metals, Infra & Telecom
-  ['LT', 'Larsen & Toubro Ltd', 'Metals', 'Metals, Infra & Telecom', nan, nan, 0.228, 0.0041],
+  ['LT', 'Larsen & Toubro Ltd', 'Metals', 'Metals, Infra & Telecom', 4110.00, -0.54, 0.228, 0.0041],
   ['BHARTIARTL', 'Bharti Airtel Ltd', 'Metals', 'Metals, Infra & Telecom', nan, nan, 0.215, 0.0055],
-  ['TATASTEEL', 'Tata Steel Ltd', 'Metals', 'Metals, Infra & Telecom', nan, nan, 0.326, -0.0016],
-  ['HINDALCO', 'Hindalco Industries Ltd', 'Metals', 'Metals, Infra & Telecom', nan, nan, 0.302, 0.0039],
-  ['ULTRACEMCO', 'UltraTech Cement Ltd', 'Metals', 'Metals, Infra & Telecom', nan, nan, 0.212, 0.0028],
+  ['TATASTEEL', 'Tata Steel Ltd', 'Metals', 'Metals, Infra & Telecom', 161.40, -0.99, 0.326, -0.0016],
+  ['HINDALCO', 'Hindalco Industries Ltd', 'Metals', 'Metals, Infra & Telecom', 921.40, 1.22, 0.302, 0.0039],
+  ['ULTRACEMCO', 'UltraTech Cement Ltd', 'Metals', 'Metals, Infra & Telecom', 12400.00, -1.63, 0.212, 0.0028],
 
   // ETFs & Hedge
   ['NIFTYBEES', 'Nippon India ETF Nifty 50 BeES', 'ETF', 'ETFs & Hedge', nan, nan, 0.142, 0.0021],
