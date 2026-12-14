@@ -1,456 +1,456 @@
 {
-  "updated_at": "2026-12-12T01:39:16",
-  "market_date": "2026-12-11",
+  "updated_at": "2026-12-15T01:33:46",
+  "market_date": "2026-12-14",
   "quotes": {
     "HDFCBANK": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 854.0,
+      "prev_close": 867.65,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "ICICIBANK": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1660.0,
+      "prev_close": 1674.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "SBIN": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1130.5,
+      "prev_close": 1141.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "KOTAKBANK": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 510.0,
+      "prev_close": 520.5,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "AXISBANK": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1424.0,
+      "prev_close": 1467.5,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "BAJFINANCE": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1073.4,
+      "prev_close": 1096.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "BAJAJFINSV": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1835.5,
+      "prev_close": 1865.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "INDUSINDBK": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 969.9,
+      "prev_close": 974.75,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "TCS": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 2670.1,
+      "prev_close": 2646.6,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "INFY": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1228.0,
+      "prev_close": 1204.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "HCLTECH": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1556.5,
+      "prev_close": 1536.1,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "WIPRO": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 200.03,
+      "prev_close": 197.74,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "TECHM": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 947.8,
+      "prev_close": 955.5,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "PERSISTENT": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 6292.5,
+      "prev_close": 6361.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "RELIANCE": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1278.8,
+      "prev_close": 1284.7,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "ONGC": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 221.4,
+      "prev_close": 219.29,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "NTPC": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 313.55,
+      "prev_close": 318.2,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "POWERGRID": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 263.9,
+      "prev_close": 265.45,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "COALINDIA": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 385.9,
+      "prev_close": 389.55,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "TATAPOWER": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 325.75,
+      "prev_close": 328.3,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "HEROMOTOCO": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 5409.0,
+      "prev_close": 5502.5,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "M&M": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 3406.0,
+      "prev_close": 3480.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "MARUTI": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 13659.0,
+      "prev_close": 13750.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "BAJAJ-AUTO": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 10225.0,
+      "prev_close": 10450.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "EICHERMOT": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 8252.0,
+      "prev_close": 8301.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "SUNPHARMA": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1918.0,
+      "prev_close": 1927.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "DRREDDY": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1417.0,
+      "prev_close": 1367.8,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "CIPLA": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1492.0,
+      "prev_close": 1496.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "APOLLOHOSP": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 9275.0,
+      "prev_close": 9360.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "ITC": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 301.1,
+      "prev_close": 305.5,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "HINDUNILVR": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 2220.0,
+      "prev_close": 2198.8,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "TITAN": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 4813.7,
+      "prev_close": 4811.8,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "NESTLEIND": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 1282.8,
+      "prev_close": 1287.7,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "ASIANPAINT": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 2572.7,
+      "prev_close": 2616.6,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "LT": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 4113.0,
+      "prev_close": 4163.5,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "BHARTIARTL": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 2000.0,
+      "prev_close": 2024.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "TATASTEEL": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 162.16,
+      "prev_close": 161.3,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "HINDALCO": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 910.4,
+      "prev_close": 905.45,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "ULTRACEMCO": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 12215.0,
+      "prev_close": 12200.0,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "NIFTYBEES": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 294.05,
+      "prev_close": 295.96,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "BANKBEES": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 663.12,
+      "prev_close": 668.49,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "ITBEES": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 38.52,
+      "prev_close": 38.15,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "JUNIORBEES": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 794.93,
+      "prev_close": 796.93,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "GOLDBEES": {
       "price": NaN,
       "close": NaN,
-      "prev_close": 105.45,
+      "prev_close": 104.37,
       "open": NaN,
       "high": NaN,
       "low": NaN,
       "change_pct": NaN,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     "LIQUIDBEES": {
-      "price": NaN,
-      "close": NaN,
-      "prev_close": 999.99,
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "change_pct": NaN,
-      "date": "2026-12-11"
+      "price": 999.99,
+      "close": 999.99,
+      "prev_close": 1000.0,
+      "open": 1000.0,
+      "high": 1000.01,
+      "low": 999.99,
+      "change_pct": -0.0,
+      "date": "2026-12-14"
     }
   }
 }

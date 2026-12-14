@@ -114,7 +114,7 @@ const RAW: Raw[] = [
   ['ITBEES', 'Nippon India ETF Nifty IT', 'ETF', 'ETFs & Hedge', nan, nan, 0.196, 0.0031],
   ['JUNIORBEES', 'Nippon India ETF Nifty Next 50', 'ETF', 'ETFs & Hedge', nan, nan, 0.185, 0.0028],
   ['GOLDBEES', 'Nippon India ETF Gold BeES', 'ETF', 'ETFs & Hedge', nan, nan, 0.124, 0.0012],
-  ['LIQUIDBEES', 'Nippon India ETF Liquid BeES', 'ETF', 'ETFs & Hedge', nan, nan, 0.004, 0.00025],
+  ['LIQUIDBEES', 'Nippon India ETF Liquid BeES', 'ETF', 'ETFs & Hedge', 999.99, -0.00, 0.004, 0.00025],
 ]
 
 export const STOCKS: Stock[] = RAW.map(([symbol, name, sector, sectorLabel, fallbackPrice, fallbackChg, vol, drift]) => {
